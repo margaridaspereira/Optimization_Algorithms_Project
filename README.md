@@ -4,4 +4,4 @@ The objective was to use the optimization library to train a neural network, rep
 Genetic Algorithm, and a second algorithm of your choice from the nature-inspired
 and swarm intelligence family.
 
-We choose 
+We choose Differential Evolution.
